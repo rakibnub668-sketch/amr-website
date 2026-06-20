@@ -1,0 +1,15 @@
+div{
+  background-color: blueviolet;
+  padding: 20px;
+}
+.second{
+  background-color: cadetblue;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  padding: 10px;
+  margin: 10px;
+}
+.third{
+  background-color: aquamarine;
+  padding: 10px;
+border-left: 20px solid orangered;
+}
